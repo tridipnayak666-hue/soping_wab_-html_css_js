@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About details</title>
+    <link rel="stylesheet" href="pg3_feedback.css">
+</head>
+<body>
+    
+    <div class="menu-icon" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <div class="menu" id="menu">                      <!--ata Manu r zono atar scr(1.1)-->
+    <a target="_blank"href="pag1.html">Home</a><br><br>
+    <a target="_blank" href="index.html">Login</a><br><br>
+    <a target="_blank"href="pg3.html">About</a><br><br>
+    <a target="_blank"href="pg3.html">Contact</a>
+  </div>
+<div class="about-container">
+
+    <h2>About Us - Best Deals Hub</h2>
+    <h3>Welcome to Best Deals Hub, your place to find the lowest prices and the best offers from top online stores. We help you compare deals from Amazon, Flipkart, Meesho, Myntra, Mahindra and many more so you never miss a good discount.</h3>
+
+    <div class="section">
+        <h2 class="section-title">Our Goal</h2>
+        <p>Make online shopping easier, faster and more affordable.</p>
+        <p>We check prices, track offers and highlight genuine deals so you can shop with confidence. Whether it’s electronics, fashion, home items or daily use products, we bring everything together in one place.</p>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">What We Provide</h2>
+        <ul>
+            <li>Real-time price comparison</li>
+            <li>Verified deals and discounts</li>           <!---list used abut (subedha guloo)-->
+            <li>Flash sale alerts</li>
+            <li>Easy and clean browsing</li>
+            <li>Trusted links to official websites</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p>Shopping online can be confusing with so many ads and fake offers. We filter out the noise and show only the deals worth your time. You save money without wasting hours searching.</p>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Our Mission</h2>
+        <p>To help shoppers get the best value for their money and enjoy a smooth, hassle-free shopping experience.</p>
+        <p>If you have suggestions or want new features, feel free to reach out. We’re always improving.</p>
+    </div>
+
+    <div class="section support-box">
+    <h2>Customer Support</h2>
+    <p>If you face any issue, want to report a wrong price, or want us to add a new store, you can contact us through our support page or email. Your feedback helps us improve.</p>
+    <form action="feedback.htlm" class="feedback_1">
+        <div class="box_1"><h2>Thanks for your feedback!</h2></div> <!----feedback from fell any problem any other problem-->
+     
+    </form>
+
+
+    <p>Email: <a href="mailto:tridipnayak66@gmail.com">tridipnayak666@gmail.com</a></p>
+</div>
+<!--(1.1)-->
+  <script>
+  function toggleMenu() { 
+    const menu = document.getElementById("menu");
+    if(menu.style.display === "block"){
+      menu.style.display = "none";
+    } else {
+      menu.style.display = "block";
+    }
+  }
+
+  window.addEventListener('click', function(e) {
+    const menu = document.getElementById("menu");
+    const menuIcon = document.querySelector('.menu-icon');
+    if (!menu.contains(e.target) && !menuIcon.contains(e.target)) {
+      menu.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>

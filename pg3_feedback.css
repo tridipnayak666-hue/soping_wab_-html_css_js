@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.menu-icon {
+    width: 30px;
+    margin: 15px;
+    cursor: pointer;
+}
+
+.menu-icon div {
+    width: 100%;
+    height: 4px;
+    background: #333;
+    margin: 6px 0;
+    border-radius: 5px;
+}
+
+#menu {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 15px;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+#menu a {
+    color: #222;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.about-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+h3 {
+    font-weight: normal;
+    color: #555;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.section-title {
+    color: #1d7dd8;
+}
+
+.section ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.support-box {
+    background: #f0f7ff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.feedback_1 {
+    margin-top: 10px;
+}
+
+.feedback_1 .box_1 {
+    display: flex;
+    gap: 10px;
+}
+
+.feedback_1 textarea {
+    width: 100%;
+    height: 70px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    resize: none;
+}
+
+.feedback_1 input[type="submit"] {
+    padding: 10px 18px;
+    border: none;
+    background: #1d7dd8;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.feedback_1 input[type="submit"]:hover {
+    background: #0c5fb6;
+}
+
+a {
+    color: #1d7dd8;
+}

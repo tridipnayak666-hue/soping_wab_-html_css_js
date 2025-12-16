@@ -1,0 +1,325 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #8183e0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color: #1c9da1;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#site-title {
+  margin: 0;
+  font-size: 1.6em;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.search-box {
+  background-color: #f0f0f0;
+  padding: 8px 15px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.search-box:focus-within {
+  border-color: #ff6600;
+}
+
+#sop {
+  border: none;
+  outline: none;
+  padding: 3px;
+  margin-left: 8px;
+  width: 350px;
+  font-size: 1em;
+  background-color: transparent;
+}
+
+.menu-icon {
+  cursor: pointer;
+  padding: 5px;
+  transition: transform 0.3s;
+}
+
+.menu-icon:hover {
+  transform: scale(1.1);
+}
+
+.menu-icon div {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+  transition: 0.4s;
+}
+
+.menu {
+  display: none;
+  position: absolute;
+  right: 20px;
+  top: 65px;
+  background-color: white;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  padding: 15px;
+  border-radius: 8px;
+  z-index: 999;
+  min-width: 120px;
+}
+
+.menu a {
+  color: #333;
+  text-decoration: none;
+  padding: 10px;
+  display: block;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  background-color: #ff6600;
+  color: white;
+}
+
+.offers {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 15px 10px;
+  gap: 15px;
+  background-color: #f8f8f8;
+  border-bottom: 1px solid #eee;
+}
+
+.offers button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff6600;
+  color: white;
+  font-size: 0.95em;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.offers button:hover {
+  background-color: #e65c00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+.product-card {
+  width: 260px;
+  height: 380px;
+  margin: 10px;
+  perspective: 1200px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94);
+  transform-style: preserve-3d;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  border-radius: 12px;
+}
+
+.product-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card-front {
+  background-color: white;
+  color: #333;
+}
+
+.card-front img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.card-front h3 {
+  margin: 10px 0 5px;
+  font-size: 1.5em;
+  color: #ac62c9;
+}
+
+.card-front p {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #cc0000;
+}
+
+.card-back {
+  background-color: #004c99;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.card-back button {
+  padding: 12px 30px;
+  border: 3px solid #ff6600;
+  border-radius: 30px;
+  background-color: #ff6600;
+  color: white;
+  font-size: 1.3em;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+.card-back button:hover {
+  background-color: white;
+  border-color: white;
+  color: #165086;
+  transform: scale(1.05);
+}
+
+.card-back p {
+  font-size: 1.2em;
+  font-weight: 500;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 15px;
+  }
+
+  #site-title {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .search-box {
+    order: 3;
+    width: 95%;
+    margin-top: 10px;
+  }
+
+  #sop {
+    width: 100%;
+  }
+
+  .menu-icon {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+  }
+
+  .menu {
+    top: 90px;
+    right: 5%;
+    left: 5%;
+    width: 90%;
+    text-align: center;
+  }
+
+  .offers {
+    gap: 8px;
+    padding: 15px 5px;
+  }
+
+  .offers button {
+    font-size: 0.85em;
+    padding: 8px 12px;
+  }
+
+  .product-card {
+    width: 90%;
+    max-width: 300px;
+  }
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.search-container input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.amazon-btn {
+  background: #febd69;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.amazon-btn:hover {
+  background: #f3a847;
+}
+
+.flipkart-btn {
+  background: #2874f0;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.flipkart-btn:hover {
+  background: #0f5dc0;
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazon.pg2</title>
+     <link rel="stylesheet" href="pg2.css">
+</head>
+<body>
+  <div class="menu-icon" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <div class="menu" id="menu">                      <!--ata Manu r zono atar scr(1.1)-->
+    <a target="_blank"href="pag1.html">Home</a><br><br>
+    <a target="_blank" href="index.html">Login</a><br><br>
+    <a target="_blank"href="pg3.html">About</a><br><br>
+    <a target="_blank"href="pg3.html">Contact</a>
+  </div>
+
+    <div>
+        <div class="best Deals"><h2>Best Deals On Day </h2></div>
+        <hr>
+        <h2>85% Off Sele</h2>
+        <h3>4.1-Star</h3>
+        
+  
+  
+  <div class="products">
+  <div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (1).webp" alt="HP VICTOR">
+        <h3>HP VICTOR</h3>
+        <p>$19000.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (2).webp" alt="Product 2">
+        <h3>Shirt Men's</h3>
+        <p>$200.00</p>
+      </div>
+      <div class="card-back">
+         <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (3).webp" alt="Product 3">
+        <h3>Samsung GALAXY Tab A9</h3>
+        <p>$1550.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div>
+
+ <div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (4).webp" alt="Product 3">
+        <h3>4060 RTX</h3>
+        <p>$1100.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div>
+  <div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (5).webp" alt="Product 3">
+        <h3> CPU-Cabinet</h3>
+        <p>$9100.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div><div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP (6).webp" alt="Product 3">
+        <h3>Shoes</h3>
+        <p>$12.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div><div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP.webp" alt="Product 3">
+        <h3>i-phon 16</h3>
+        <p>$120.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div><div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP.jpg" alt="Product 3">
+        <h3>Camera system</h3>
+        <p>$1250.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div><div class="product-card">
+    <div class="card-inner">
+      <div class="card-front">
+        <img src="OIP_1.jpg" alt="Product 3">
+        <h3>Shirt-Men's</h3>
+        <p>$155.00</p>
+      </div>
+      <div class="card-back">
+        <button>Buy Now</button>
+        <p>In Stock</p>
+      </div>
+    </div>
+  </div>
+  </div>
+
+    </div>
+    <!------------------------------(ai helping)---------------------(1.1)--------------------------------------->
+    <script>
+  function toggleMenu() {
+    const menu = document.getElementById("menu");
+    if(menu.style.display === "block"){
+      menu.style.display = "none";
+    } else {
+      menu.style.display = "block";
+    }
+  }
+
+  window.addEventListener('click', function(e) {
+    const menu = document.getElementById("menu");
+    const menuIcon = document.querySelector('.menu-icon');
+    if (!menu.contains(e.target) && !menuIcon.contains(e.target)) {
+      menu.style.display = 'none';
+    }
+  });
+</script>
+ 
+</body>
+</html>
